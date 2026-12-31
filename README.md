@@ -2,7 +2,11 @@
 
 Working examples and guides for the small data tools that DAMOZOP publishes on [Apify](https://apify.com/damozop).
 
-No examples yet. A tool is added here only after it has passed our own quality checks. Each page will show the problem it solves, a real result and code that we have run.
+| Tool | For whom | Guide |
+|---|---|---|
+| [Website Traffic Estimator by Country](https://apify.com/damozop/website-traffic-by-country) | Agencies and sales teams with a list of websites | [How to sort a list of websites by traffic from one country](website-traffic-by-country/README.md) |
+
+A tool is added here only after it has passed our own quality checks. Each page shows the problem it solves, a real result and code that we have run.
 
 ## Who makes this
 

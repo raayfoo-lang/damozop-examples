@@ -1,0 +1,560 @@
+[
+  {
+    "website": "katzsdelicatessen.com",
+    "domain": "katzsdelicatessen.com",
+    "country": "United States",
+    "monthlyVisits": 1000000,
+    "monthlyVisitsLow": 200000,
+    "monthlyVisitsHigh": 3600000,
+    "isMinimum": false,
+    "countrySharePercent": 89,
+    "countryShareType": "estimate",
+    "totalMonthlyVisits": 1100000,
+    "topCountry": "United States",
+    "topCountries": [
+      {
+        "country": "United States",
+        "code": "US",
+        "monthlyVisits": 1000000,
+        "sharePercent": 89,
+        "isMinimum": false
+      },
+      {
+        "country": "United Kingdom",
+        "code": "GB",
+        "monthlyVisits": 24000,
+        "sharePercent": 2,
+        "isMinimum": false
+      },
+      {
+        "country": "Germany",
+        "code": "DE",
+        "monthlyVisits": 15000,
+        "sharePercent": 1,
+        "isMinimum": false
+      },
+      {
+        "country": "France",
+        "code": "FR",
+        "monthlyVisits": 12000,
+        "sharePercent": 1,
+        "isMinimum": false
+      },
+      {
+        "country": "Mexico",
+        "code": "MX",
+        "monthlyVisits": 11000,
+        "sharePercent": 1,
+        "isMinimum": false
+      },
+      {
+        "country": "Netherlands",
+        "code": "NL",
+        "monthlyVisits": 10000,
+        "sharePercent": 0.9,
+        "isMinimum": false
+      },
+      {
+        "country": "Canada",
+        "code": "CA",
+        "monthlyVisits": 9300,
+        "sharePercent": 0.8,
+        "isMinimum": false
+      },
+      {
+        "country": "India",
+        "code": "IN",
+        "monthlyVisits": 8700,
+        "sharePercent": 0.8,
+        "isMinimum": false
+      },
+      {
+        "country": "Spain",
+        "code": "ES",
+        "monthlyVisits": 7000,
+        "sharePercent": 0.6,
+        "isMinimum": false
+      },
+      {
+        "country": "Italy",
+        "code": "IT",
+        "monthlyVisits": 7000,
+        "sharePercent": 0.6,
+        "isMinimum": false
+      }
+    ],
+    "countriesFound": 15,
+    "popularityVsYearAgo": "similar",
+    "dataMonth": "2026-11"
+  },
+  {
+    "website": "levainbakery.com",
+    "domain": "levainbakery.com",
+    "country": "United States",
+    "monthlyVisits": 1000000,
+    "monthlyVisitsLow": 200000,
+    "monthlyVisitsHigh": 3600000,
+    "isMinimum": false,
+    "countrySharePercent": 87,
+    "countryShareType": "estimate",
+    "totalMonthlyVisits": 1200000,
+    "topCountry": "United States",
+    "topCountries": [
+      {
+        "country": "United States",
+        "code": "US",
+        "monthlyVisits": 1000000,
+        "sharePercent": 87,
+        "isMinimum": false
+      },
+      {
+        "country": "United Kingdom",
+        "code": "GB",
+        "monthlyVisits": 24000,
+        "sharePercent": 2,
+        "isMinimum": false
+      },
+      {
+        "country": "Brazil",
+        "code": "BR",
+        "monthlyVisits": 22000,
+        "sharePercent": 2,
+        "isMinimum": false
+      },
+      {
+        "country": "France",
+        "code": "FR",
+        "monthlyVisits": 18000,
+        "sharePercent": 2,
+        "isMinimum": false
+      },
+      {
+        "country": "India",
+        "code": "IN",
+        "monthlyVisits": 12000,
+        "sharePercent": 1,
+        "isMinimum": false
+      },
+      {
+        "country": "Mexico",
+        "code": "MX",
+        "monthlyVisits": 11000,
+        "sharePercent": 0.9,
+        "isMinimum": false
+      },
+      {
+        "country": "Canada",
+        "code": "CA",
+        "monthlyVisits": 9300,
+        "sharePercent": 0.8,
+        "isMinimum": false
+      },
+      {
+        "country": "Argentina",
+        "code": "AR",
+        "monthlyVisits": 7500,
+        "sharePercent": 0.7,
+        "isMinimum": false
+      },
+      {
+        "country": "Spain",
+        "code": "ES",
+        "monthlyVisits": 7000,
+        "sharePercent": 0.6,
+        "isMinimum": false
+      },
+      {
+        "country": "Germany",
+        "code": "DE",
+        "monthlyVisits": 7000,
+        "sharePercent": 0.6,
+        "isMinimum": false
+      }
+    ],
+    "countriesFound": 17,
+    "popularityVsYearAgo": "similar",
+    "dataMonth": "2026-11"
+  },
+  {
+    "website": "peterluger.com",
+    "domain": "peterluger.com",
+    "country": "United States",
+    "monthlyVisits": 220000,
+    "monthlyVisitsLow": 44000,
+    "monthlyVisitsHigh": 790000,
+    "isMinimum": false,
+    "countrySharePercent": 73,
+    "countryShareType": "estimate",
+    "totalMonthlyVisits": 300000,
+    "topCountry": "United States",
+    "topCountries": [
+      {
+        "country": "United States",
+        "code": "US",
+        "monthlyVisits": 220000,
+        "sharePercent": 73,
+        "isMinimum": false
+      },
+      {
+        "country": "United Kingdom",
+        "code": "GB",
+        "monthlyVisits": 24000,
+        "sharePercent": 8,
+        "isMinimum": false
+      },
+      {
+        "country": "Brazil",
+        "code": "BR",
+        "monthlyVisits": 15000,
+        "sharePercent": 5,
+        "isMinimum": false
+      },
+      {
+        "country": "Canada",
+        "code": "CA",
+        "monthlyVisits": 9300,
+        "sharePercent": 3,
+        "isMinimum": false
+      },
+      {
+        "country": "Germany",
+        "code": "DE",
+        "monthlyVisits": 7000,
+        "sharePercent": 2,
+        "isMinimum": false
+      },
+      {
+        "country": "Mexico",
+        "code": "MX",
+        "monthlyVisits": 4200,
+        "sharePercent": 1,
+        "isMinimum": false
+      },
+      {
+        "country": "Japan",
+        "code": "JP",
+        "monthlyVisits": 3900,
+        "sharePercent": 1,
+        "isMinimum": false
+      },
+      {
+        "country": "South Korea",
+        "code": "KR",
+        "monthlyVisits": 3900,
+        "sharePercent": 1,
+        "isMinimum": false
+      },
+      {
+        "country": "Israel",
+        "code": "IL",
+        "monthlyVisits": 3900,
+        "sharePercent": 1,
+        "isMinimum": false
+      },
+      {
+        "country": "Taiwan",
+        "code": "TW",
+        "monthlyVisits": 3900,
+        "sharePercent": 1,
+        "isMinimum": false
+      }
+    ],
+    "countriesFound": 13,
+    "popularityVsYearAgo": "similar",
+    "dataMonth": "2026-11"
+  },
+  {
+    "website": "juniorscheesecake.com",
+    "domain": "juniorscheesecake.com",
+    "country": "United States",
+    "monthlyVisits": 170000,
+    "monthlyVisitsLow": 33000,
+    "monthlyVisitsHigh": 600000,
+    "isMinimum": false,
+    "countrySharePercent": 89,
+    "countryShareType": "estimate",
+    "totalMonthlyVisits": 190000,
+    "topCountry": "United States",
+    "topCountries": [
+      {
+        "country": "United States",
+        "code": "US",
+        "monthlyVisits": 170000,
+        "sharePercent": 89,
+        "isMinimum": false
+      },
+      {
+        "country": "United Kingdom",
+        "code": "GB",
+        "monthlyVisits": 11000,
+        "sharePercent": 6,
+        "isMinimum": false
+      },
+      {
+        "country": "Canada",
+        "code": "CA",
+        "monthlyVisits": 6500,
+        "sharePercent": 4,
+        "isMinimum": false
+      },
+      {
+        "country": "Japan",
+        "code": "JP",
+        "monthlyVisits": 2700,
+        "sharePercent": 1,
+        "isMinimum": false
+      }
+    ],
+    "countriesFound": 4,
+    "popularityVsYearAgo": "down",
+    "dataMonth": "2026-11"
+  },
+  {
+    "website": "joespizzanyc.com",
+    "domain": "joespizzanyc.com",
+    "country": "United States",
+    "monthlyVisits": 93000,
+    "monthlyVisitsLow": 19000,
+    "monthlyVisitsHigh": 340000,
+    "isMinimum": false,
+    "countrySharePercent": 71,
+    "countryShareType": "estimate",
+    "totalMonthlyVisits": 130000,
+    "topCountry": "United States",
+    "topCountries": [
+      {
+        "country": "United States",
+        "code": "US",
+        "monthlyVisits": 93000,
+        "sharePercent": 71,
+        "isMinimum": false
+      },
+      {
+        "country": "United Kingdom",
+        "code": "GB",
+        "monthlyVisits": 11000,
+        "sharePercent": 8,
+        "isMinimum": false
+      },
+      {
+        "country": "Brazil",
+        "code": "BR",
+        "monthlyVisits": 10000,
+        "sharePercent": 8,
+        "isMinimum": false
+      },
+      {
+        "country": "Canada",
+        "code": "CA",
+        "monthlyVisits": 6500,
+        "sharePercent": 5,
+        "isMinimum": false
+      },
+      {
+        "country": "France",
+        "code": "FR",
+        "monthlyVisits": 3700,
+        "sharePercent": 3,
+        "isMinimum": false
+      },
+      {
+        "country": "Italy",
+        "code": "IT",
+        "monthlyVisits": 3200,
+        "sharePercent": 2,
+        "isMinimum": false
+      },
+      {
+        "country": "Germany",
+        "code": "DE",
+        "monthlyVisits": 2100,
+        "sharePercent": 2,
+        "isMinimum": false
+      },
+      {
+        "country": "Spain",
+        "code": "ES",
+        "monthlyVisits": 1800,
+        "sharePercent": 1,
+        "isMinimum": false
+      }
+    ],
+    "countriesFound": 8,
+    "popularityVsYearAgo": "similar",
+    "dataMonth": "2026-11"
+  },
+  {
+    "website": "carbonenewyork.com",
+    "domain": "carbonenewyork.com",
+    "country": "United States",
+    "monthlyVisits": 93000,
+    "monthlyVisitsLow": 19000,
+    "monthlyVisitsHigh": 340000,
+    "isMinimum": false,
+    "countrySharePercent": 79,
+    "countryShareType": "estimate",
+    "totalMonthlyVisits": 120000,
+    "topCountry": "United States",
+    "topCountries": [
+      {
+        "country": "United States",
+        "code": "US",
+        "monthlyVisits": 93000,
+        "sharePercent": 79,
+        "isMinimum": false
+      },
+      {
+        "country": "United Kingdom",
+        "code": "GB",
+        "monthlyVisits": 11000,
+        "sharePercent": 9,
+        "isMinimum": false
+      },
+      {
+        "country": "Canada",
+        "code": "CA",
+        "monthlyVisits": 9300,
+        "sharePercent": 8,
+        "isMinimum": false
+      },
+      {
+        "country": "Australia",
+        "code": "AU",
+        "monthlyVisits": 4900,
+        "sharePercent": 4,
+        "isMinimum": false
+      }
+    ],
+    "countriesFound": 4,
+    "popularityVsYearAgo": "similar",
+    "dataMonth": "2026-11"
+  },
+  {
+    "website": "gramercytavern.com",
+    "domain": "gramercytavern.com",
+    "country": "United States",
+    "monthlyVisits": 93000,
+    "monthlyVisitsLow": 19000,
+    "monthlyVisitsHigh": 340000,
+    "isMinimum": false,
+    "countrySharePercent": 74,
+    "countryShareType": "estimate",
+    "totalMonthlyVisits": 130000,
+    "topCountry": "United States",
+    "topCountries": [
+      {
+        "country": "United States",
+        "code": "US",
+        "monthlyVisits": 93000,
+        "sharePercent": 74,
+        "isMinimum": false
+      },
+      {
+        "country": "United Kingdom",
+        "code": "GB",
+        "monthlyVisits": 24000,
+        "sharePercent": 19,
+        "isMinimum": false
+      },
+      {
+        "country": "Canada",
+        "code": "CA",
+        "monthlyVisits": 9300,
+        "sharePercent": 7,
+        "isMinimum": false
+      }
+    ],
+    "countriesFound": 3,
+    "popularityVsYearAgo": "similar",
+    "dataMonth": "2026-11"
+  },
+  {
+    "website": "russanddaughters.com",
+    "domain": "russanddaughters.com",
+    "country": "United States",
+    "monthlyVisits": 56000,
+    "monthlyVisitsLow": 11000,
+    "monthlyVisitsHigh": 200000,
+    "isMinimum": false,
+    "countrySharePercent": 83,
+    "countryShareType": "estimate",
+    "totalMonthlyVisits": 68000,
+    "topCountry": "United States",
+    "topCountries": [
+      {
+        "country": "United States",
+        "code": "US",
+        "monthlyVisits": 56000,
+        "sharePercent": 83,
+        "isMinimum": false
+      },
+      {
+        "country": "United Kingdom",
+        "code": "GB",
+        "monthlyVisits": 10000,
+        "sharePercent": 15,
+        "isMinimum": false
+      },
+      {
+        "country": "Canada",
+        "code": "CA",
+        "monthlyVisits": 1800,
+        "sharePercent": 3,
+        "isMinimum": false
+      }
+    ],
+    "countriesFound": 3,
+    "popularityVsYearAgo": "down",
+    "dataMonth": "2026-11"
+  },
+  {
+    "website": "lilianewyork.com",
+    "domain": "lilianewyork.com",
+    "country": "United States",
+    "monthlyVisits": 42000,
+    "monthlyVisitsLow": 8400,
+    "monthlyVisitsHigh": 150000,
+    "isMinimum": false,
+    "countrySharePercent": 100,
+    "countryShareType": "estimate",
+    "totalMonthlyVisits": 42000,
+    "topCountry": "United States",
+    "topCountries": [
+      {
+        "country": "United States",
+        "code": "US",
+        "monthlyVisits": 42000,
+        "sharePercent": 100,
+        "isMinimum": false
+      }
+    ],
+    "countriesFound": 1,
+    "popularityVsYearAgo": "down",
+    "dataMonth": "2026-11"
+  },
+  {
+    "website": "lombardis.com",
+    "domain": "lombardis.com",
+    "country": "United States",
+    "monthlyVisits": 27000,
+    "monthlyVisitsLow": 5500,
+    "monthlyVisitsHigh": 99000,
+    "isMinimum": false,
+    "countrySharePercent": 100,
+    "countryShareType": "estimate",
+    "totalMonthlyVisits": 27000,
+    "topCountry": "United States",
+    "topCountries": [
+      {
+        "country": "United States",
+        "code": "US",
+        "monthlyVisits": 27000,
+        "sharePercent": 100,
+        "isMinimum": false
+      }
+    ],
+    "countriesFound": 1,
+    "popularityVsYearAgo": "similar",
+    "dataMonth": "2026-11"
+  }
+]
