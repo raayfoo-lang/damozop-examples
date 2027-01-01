@@ -14,7 +14,7 @@ A site that is missing is usually very small, new or renamed. A band is not a nu
 
 ## For a long list
 
-Our tool, [Website Traffic Estimator by Country](https://apify.com/damozop/website-traffic-by-country), turns three months of these bands into an estimate of monthly visits from the country you choose. It costs $1 per 1,000 websites with an estimate, and websites without one are free.
+Our tool, [Website Traffic Checker by Country, Bulk Estimates](https://apify.com/damozop/website-traffic-by-country), turns three months of these bands into an estimate of monthly visits from the country you choose. It costs $1 per 1,000 websites with an estimate, and websites without one are free.
 
 This is its result for ten New York restaurants, with visits from the United States, November 2026 ([input](input.json), [full result](result.json)):
 
